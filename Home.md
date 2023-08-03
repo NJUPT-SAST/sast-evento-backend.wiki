@@ -1,4 +1,4 @@
-![sast evento banner](https://sast-evento-1309205610.cos.ap-shanghai.myqcloud.com/output_1691069571550)
+![sast evento banner](https://github.com/feellmoose/img/blob/main/output.png?raw=true)
 ## SAST Evento 简介
 
 ​		SAST Evento 是一个 SAST 的事件管理系统。该系统设计的初衷是为了解决以往活动过程中遇到的问题，例如：活动信息收集效率低，活动时间安排易冲突，活动质量无反馈难量化，活动表需要手动导出等。
